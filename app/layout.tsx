@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: 'Nekobi',
-  description: '고양이 닌자를 찾아라!',
+  description: '고양이 닌자를 찾아라!!!냐용',
 };
 
 export default function RootLayout({
